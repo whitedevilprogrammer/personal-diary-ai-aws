@@ -202,6 +202,12 @@ It demonstrates:
 
 > This implementation helps ensure data privacy between client and server in production-ready apps like this personal diary.
 
+---
+
+## 🔒 Reset your password through email
+
+<img width="1910" height="981" alt="image" src="https://github.com/user-attachments/assets/3306c1d9-282c-43a6-b2ef-aeb158a62149" />
+
 
 ✅ 👨‍💻 Author: **Ellalan Haridoss — Full Stack Developer (Golang | Vue.js)**  
 - GitHub: [whitedevilprogrammer](https://github.com/whitedevilprogrammer)  
