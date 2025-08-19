@@ -153,6 +153,12 @@ A quick preview of the Personal Diary app powered by Golang, Vue.js, MongoDB, Ch
 
 ---
 
+## AWS EC2 Instances
+First you must create the AWS EC2 GoVueMongoDBServer Instance.
+<img width="1897" height="465" alt="image" src="https://github.com/user-attachments/assets/22ac0323-37c0-4beb-b7ea-81a7e588c256" />
+
+---
+
 ### 🏠 Dashboard — Diary Overview  
 An elegant dashboard displaying your AI-enhanced diary entries.  
 <img src="https://github.com/user-attachments/assets/7ec9a3a7-312a-49ec-80ce-4dbae91ac2c0" width="100%" alt="Diary Dashboard" />
